@@ -9,4 +9,8 @@ To create this project, you're going to need the Connected Cellular BeagleBone I
 * A Cellular Antenna
 * A power supply and USB cable
 
-You may also want a [micro-HDMI to HDMI cable](https://www.amazon.com/gp/product/B014I8TVLI/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1) for troubleshooting and testing your cellular connection.
+You may also want a [micro-HDMI to HDMI cable](https://www.amazon.com/gp/product/B014I8TVLI/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1) for troubleshooting and testing your cellular connection directly (you'll need a monitor/tv and a bluetooth keyboard and mouse, too, but you most likely already own those!).
+
+You'll also want some sensors for the Grove cape. [There are a lot of different sensors](http://www.digikey.com/en/pdf/s/seeed/sensor-packs) and most of them are compatible with the cape. The two used in this project are the [light sensor](http://www.digikey.com/product-detail/en/seeed-technology-co-ltd/101020014/1597-1125-ND/5482603) and the [air quality sensor](http://www.digikey.com/product-detail/en/seeed-technology-co-ltd/101020078/1597-1162-ND/5774953).
+
+[<< Introduction](Home) - [Part 1: Connecting the Nimbelink Cellular Module >>](Part-1.-Connecting-the-Nimbelink-Cellular-Module)
