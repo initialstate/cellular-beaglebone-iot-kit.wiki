@@ -4,4 +4,4 @@ Before you even power on your Beaglebone, we can attach the Nimbelink cellular c
 
 We'll go over each of those steps in detail in this section.
 
-[<< Getting Started] (Getting-Started) - [Attaching the Skywire Modem and Antenna >>](Part-1.-Attaching-the-Skywire-Modem-and-Antenna)
+[<< Getting Started] (Getting-Started) - [Part 1: Attaching the Skywire Modem and Antenna >>](Part-1.-Attaching-the-Skywire-Modem-and-Antenna)
