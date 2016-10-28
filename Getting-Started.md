@@ -13,4 +13,6 @@ You may also want a [micro-HDMI to HDMI cable](https://www.amazon.com/gp/product
 
 You'll also want some sensors for the Grove cape. [There are a lot of different sensors](http://www.digikey.com/en/pdf/s/seeed/sensor-packs) and most of them are compatible with the cape. The two used in this project are the [light sensor](http://www.digikey.com/product-detail/en/seeed-technology-co-ltd/101020014/1597-1125-ND/5482603) and the [air quality sensor](http://www.digikey.com/product-detail/en/seeed-technology-co-ltd/101020078/1597-1162-ND/5774953).
 
+All of these pieces, including the sensors, just plug into each other, so putting everything together is a piece of cake.
+
 [<< Introduction](Home) - [Part 1: Connecting the Nimbelink Cellular Module >>](Part-1.-Connecting-the-Nimbelink-Cellular-Module)
