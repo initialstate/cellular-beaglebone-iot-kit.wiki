@@ -87,8 +87,11 @@ In the next section we just need to uncomment the line for the Beaglebone - remo
 
 There are also a couple settings to add to the bottom of the file:
 ```
-EXTRA LINES
+debug
+updetach
 ```
+
+You can see what the entire file should look like once you're done editing [here](https://github.com/initialstate/cellular-beaglebone-iot-kit/blob/master/fona).
 
 Save this with **Ctl-X**, **Y**.
 
@@ -102,6 +105,8 @@ Towards the bottom of the file you'll see the line:
 
 Change this to:
 ```OK              AT+CGDCONT=1,"IP","\T"```
+
+You can also see what this file should look like in its entirety [here](https://github.com/initialstate/cellular-beaglebone-iot-kit/blob/master/gprs).
 
 Save and exit the file.
 
