@@ -4,4 +4,14 @@ I connected mine to the Analog 2 port (clearly marked on the Grove cape itself).
 
 [PICTURE OF LIGHT SENSOR ON GROVE CAPE]
 
-To test your light sensor, run the [light.py] script. Be sure to change the pin number if you used a different one.
+To test your light sensor, run the [light.py](https://github.com/initialstate/cellular-beaglebone-iot-kit/blob/master/light.py) script:
+```
+python light.py
+```
+Be sure to change the pin number if you used a different one. If everything's working correctly, you should see the exact reading and a relative brightness level print out!
+
+> Note: The Adafruit BBIO library should already be installed on your Beaglebone, but if you get an error that it's not found run the script with **sudo**.
+
+> Further note: The light sensor does _not_ measure in lumen or any unit in particular - it's measurements simply reflect the trend of light intensity.
+
+[<< Part 3: Connecting the Grove Cape](Part-3.-Connecting-the-Grove-Cape) - [Part 3: Air Quality Sensor >>](Part-3.-Air-Quality-Sensor)
