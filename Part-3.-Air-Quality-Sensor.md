@@ -12,4 +12,4 @@ Be sure to change the pin number if you used a different one. If everything's wo
 
 > Note: The Adafruit BBIO library should already be installed on your Beaglebone, but if you get an error that it's not found run the script with **sudo**.
 
-[<< Part 3: Light Sensor](Part-3.-Light-Sensor) - [Part 4: Streaming](Part-4.-Streaming >>)
+[<< Part 3: Light Sensor](Part-3.-Light-Sensor) - [Part 4: Streaming >>](Part-4.-Streaming)
