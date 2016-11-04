@@ -1,8 +1,7 @@
 For this part I used [this Grove Air Quality sensor](https://www.seeedstudio.com/Grove---Air-quality-sensor-v1.3-p-2439.html). Like the light sensor, just plug one end of the included wire into the sensor and the other end into the correct type of port on the cape.
 
 I connected mine to the Analog 0 port (clearly marked on the Grove cape itself).
-
-[PICTURE OF AIR SENSOR ON GROVE CAPE]
+![img_1698](https://cloud.githubusercontent.com/assets/10930201/20016055/e41eb702-a28b-11e6-9471-853a4f318104.JPG)
 
 To test your air quality sensor, run the [airquality.py](https://github.com/initialstate/cellular-beaglebone-iot-kit/blob/master/airquality.py) script:
 ```
