@@ -1,4 +1,4 @@
-[EQUIPMENT PICTURE]
+![img_1708](https://cloud.githubusercontent.com/assets/10930201/20016045/e40835f4-a28b-11e6-9421-41171e76c4e8.JPG)
 
 To create this project, you're going to need the Connected Cellular BeagleBone IoT Development Kit [LINK] from DigiKey. The kit includes:
 * A Beaglebone Black
