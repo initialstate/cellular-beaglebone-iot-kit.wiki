@@ -2,7 +2,7 @@ For this part I used [this Grove Light sensor](https://www.seeedstudio.com/Grove
 
 I connected mine to the Analog 2 port (clearly marked on the Grove cape itself).
 
-[PICTURE OF LIGHT SENSOR ON GROVE CAPE]
+![img_1697](https://cloud.githubusercontent.com/assets/10930201/20016054/e41e76b6-a28b-11e6-88d5-853527bfd289.JPG)
 
 To test your light sensor, run the [light.py](https://github.com/initialstate/cellular-beaglebone-iot-kit/blob/master/light.py) script:
 ```
