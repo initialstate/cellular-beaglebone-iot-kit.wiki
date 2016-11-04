@@ -7,7 +7,7 @@ First things first, make sure you've found and popped out your Aeris SIM card. G
 
 
 
-<img src="https://cloud.githubusercontent.com/assets/10930201/20016049/e40f5ea6-a28b-11e6-8825-93c654853994.JPG" width="45%"><img src="https://cloud.githubusercontent.com/assets/10930201/20016050/e4106882-a28b-11e6-964c-1fe81a7344c2.JPG" width="45%">
+<img src="https://cloud.githubusercontent.com/assets/10930201/20016049/e40f5ea6-a28b-11e6-8825-93c654853994.JPG" width="50%"><img src="https://cloud.githubusercontent.com/assets/10930201/20016050/e4106882-a28b-11e6-964c-1fe81a7344c2.JPG" width="50%">
 
 Now to attach the NimbeLink cape - you'll notice a notch on one end and a curved edge on the other. The notch fits perfectly over the Beaglebone's ethernet port, so make sure you orient the cape correctly before gently pressing the cape's pins into the Beaglebone's P8 and P9 headers.
 
