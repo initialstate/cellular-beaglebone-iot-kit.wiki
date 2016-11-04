@@ -1,0 +1,1 @@
+A network connection lets our Beaglebone communicate with the outside world. So why don't we move some of that sensor data to a dashboard that's accessible from a web browser anywhere?
