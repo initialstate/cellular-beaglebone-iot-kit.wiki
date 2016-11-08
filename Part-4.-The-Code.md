@@ -13,6 +13,21 @@ Run the example script again:
 ```
 python is_example.py
 ```
-_OR_ try a modified version of the light sensor reading script:
-```python
+_OR_ try a [modified version of the light sensor reading script](https://github.com/initialstate/cellular-beaglebone-iot-kit/blob/master/streamlight.py):
+```
+python streamlight.py
+```
+And the [air quality script](https://github.com/initialstate/cellular-beaglebone-iot-kit/blob/master/streamairquality.py):
+```
+python streamairquality.py
+```
+
+Check your [Initial State dashboard](https://app.initialstate.com/#/tiles) to see your new buckets pop up. If they don't appear, you may need to check your cell connection.
+
+If you want any of these scripts to run uninterrupted once you start them, just add "nohup" to the beginning and "&" to the end, like so:
+```
+nohup python streamlight.py &
+```
+
+[<< Part 4: Initial State](Part-4.-Initial-State) - [Part 4: Your Personal Dashboard >>](Part-4.-Your-Personal-Dashboard)
 
