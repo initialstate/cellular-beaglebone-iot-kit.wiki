@@ -1,0 +1,2 @@
+Streaming the light level and air quality is cool, and seeing it update in real-time on a web-based dashboard is cooler, but the dashboard is a bit plain.
+<img width="100%" alt="bbbsample1" src="https://cloud.githubusercontent.com/assets/10930201/20117581/e293d94c-a5c6-11e6-8822-aa9a1e798f2e.png">
