@@ -13,11 +13,11 @@ Run the example script again:
 ```
 python is_example.py
 ```
-_OR_ try a [modified version of the light sensor reading script](https://github.com/initialstate/cellular-beaglebone-iot-kit/blob/master/streamlight.py):
+_OR_ try a [modified version of the light sensor reading script](https://github.com/initialstate/cellular-beaglebone-iot-kit/blob/master/streamlight.py). **Be sure to add your Access Key on line 7!**
 ```
 python streamlight.py
 ```
-And the [air quality script](https://github.com/initialstate/cellular-beaglebone-iot-kit/blob/master/streamairquality.py):
+And the [air quality script](https://github.com/initialstate/cellular-beaglebone-iot-kit/blob/master/streamairquality.py). **Be sure to add your Access Key on line 7!**
 ```
 python streamairquality.py
 ```
