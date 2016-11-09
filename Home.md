@@ -1,1 +1,1 @@
-Welcome to the cellular-beaglebone-iot-kit wiki!
+![bbbmain](https://cloud.githubusercontent.com/assets/10930201/20152152/b502940c-a682-11e6-8b77-228eeca11155.png)
