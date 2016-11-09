@@ -29,5 +29,7 @@ If you want any of these scripts to run uninterrupted once you start them, just 
 nohup python streamlight.py &
 ```
 
+> Note: Being able to start the PPP connection on boot and then run whatever script you'd like would be ideal. I don't go over how to do that here, but [Adafruit has a helpful tutorial](https://learn.adafruit.com/fona-tethering-to-raspberry-pi-or-beaglebone-black/usage), and, since the Beaglebone runs Debian, you can also use [crontab](http://www.computerhope.com/unix/ucrontab.htm).
+
 [<< Part 4: Initial State](Part-4.-Initial-State) - [Part 4: Your Personal Dashboard >>](Part-4.-Your-Personal-Dashboard)
 
