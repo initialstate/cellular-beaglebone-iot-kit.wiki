@@ -4,6 +4,6 @@ First we'll update the Beaglebone's software and kernel; then we can establish a
 
 Let's get started!
 
-> Note: For detailed PDF instructions, see [here](https://github.com/initialstate/cellular-beaglebone-iot-kit/blob/master/aeris-cellular-kit-quickstart-guide.pdf).
+> Note: For detailed PDF instructions, see [here](https://drive.google.com/file/d/0Bzfu2gOzaNsja01FSzM1ckZUSEk/view?usp=sharing).
 
 [<< Part 1: SIM Card Setup](Part-1.-SIM-Card-Setup) - [Part 2: Cellular Setup >>](Part-2.-Cellular-Setup)
