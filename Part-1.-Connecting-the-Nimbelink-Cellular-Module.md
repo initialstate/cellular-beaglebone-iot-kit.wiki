@@ -4,6 +4,6 @@ Before you even power on your Beaglebone, we can attach the Nimbelink cellular c
 
 We'll go over each of those steps in detail in this section.
 
-> Note: For detailed PDF instructions, see [here](https://github.com/initialstate/cellular-beaglebone-iot-kit/blob/master/aeris-cellular-kit-quickstart-guide.pdf).
+> Note: For detailed PDF instructions, see [here](https://drive.google.com/file/d/0Bzfu2gOzaNsja01FSzM1ckZUSEk/view?usp=sharing).
 
 [<< Getting Started] (Getting-Started) - [Part 1: Attaching the Skywire Modem and Antenna >>](Part-1.-Attaching-the-Skywire-Modem-and-Antenna)
