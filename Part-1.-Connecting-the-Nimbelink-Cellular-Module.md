@@ -6,4 +6,4 @@ We'll go over each of those steps in detail in this section.
 
 > Note: For detailed PDF instructions, see [here](https://drive.google.com/file/d/0Bzfu2gOzaNsja01FSzM1ckZUSEk/view?usp=sharing).
 
-[<< Getting Started] (Getting-Started) - [Part 1: Attaching the Skywire Modem and Antenna >>](Part-1.-Attaching-the-Skywire-Modem-and-Antenna)
+[<< Introduction](Home) - [Part 1: Attaching the Skywire Modem and Antenna >>](Part-1.-Attaching-the-Skywire-Modem-and-Antenna)
