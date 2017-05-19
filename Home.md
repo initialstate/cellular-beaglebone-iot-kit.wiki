@@ -13,4 +13,4 @@ This tutorial goes over assembling the kit and getting started with a dashboard 
 
 Let's get started!
 
-[Getting Started >>] (Getting-Started)
+[Part 1: Connecting the Nimbelink Cellular Module >>](Part-1.-Connecting-the-Nimbelink-Cellular-Module)
