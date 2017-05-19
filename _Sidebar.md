@@ -1,7 +1,6 @@
 ## Cellular Beaglebone IoT Kit
 
 - [Introduction](Home)
-- [Getting Started] (Getting-Started)
 - [**Part 1**: Connecting the Nimbelink Cellular Module](Part-1.-Connecting-the-Nimbelink-Cellular-Module)
     - [Attaching the Skywire Modem and Antenna](Part-1.-Attaching-the-Skywire-Modem-and-Antenna)
     - [SIM Card Setup](Part-1.-SIM-Card-Setup)
